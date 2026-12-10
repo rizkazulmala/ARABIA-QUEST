@@ -1,0 +1,870 @@
+{
+  "grade": 7,
+  "world": "istima",
+  "status": "draft_unverified",
+  "reviewNotice": "Draf, belum diperiksa guru. Rekaman manusia belum disediakan.",
+  "missions": [
+    {
+      "id": "istima-g7-m1",
+      "world": "istima",
+      "grade": 7,
+      "semester": 1,
+      "number": 1,
+      "title": "Di Ruang Kelas",
+      "subtitle": "Dengarkan audio dan temukan informasi penting",
+      "status": "draft_unverified",
+      "duration": 6,
+      "story": {
+        "title": "Di Ruang Kelas",
+        "arabic": "فِي الْفَصْلِ",
+        "transcript": "السَّلَامُ عَلَيْكُمْ. صَبَاحُ الْخَيْرِ. الْيَوْمَ نَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْفَصْلِ.",
+        "translation": "Assalamu’alaikum. Selamat pagi. Hari ini kita belajar Bahasa Arab di kelas.",
+        "questions": [
+          [
+            "أَيْنَ يَدْرُسُ الطُّلَّابُ؟",
+            "Di mana siswa belajar?",
+            [
+              "فِي الْفَصْلِ",
+              "Di kelas",
+              "فِي الْمَكْتَبَةِ",
+              "Di perpustakaan",
+              "فِي الْمَلْعَبِ",
+              "Di lapangan"
+            ],
+            0,
+            "Audio menyebut فِي الْفَصْلِ, di dalam kelas."
+          ],
+          [
+            "مَاذَا يَدْرُسُونَ؟",
+            "Apa yang mereka pelajari?",
+            [
+              "اللُّغَةَ الْعَرَبِيَّةَ",
+              "Bahasa Arab",
+              "الرِّيَاضِيَّاتِ",
+              "Matematika",
+              "التَّارِيخَ",
+              "Sejarah"
+            ],
+            0,
+            "Audio menyebut اللُّغَةَ الْعَرَبِيَّةَ."
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "i1",
+          "arabic": "أَيْنَ يَدْرُسُ الطُّلَّابُ؟",
+          "prompt": "Di mana siswa belajar?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Di kelas",
+              "arabic": "فِي الْفَصْلِ"
+            },
+            {
+              "id": "1",
+              "label": "Di perpustakaan",
+              "arabic": "فِي الْمَكْتَبَةِ"
+            },
+            {
+              "id": "2",
+              "label": "Di lapangan",
+              "arabic": "فِي الْمَلْعَبِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut فِي الْفَصْلِ, di dalam kelas.",
+          "skill": "Pemahaman simakan"
+        },
+        {
+          "id": "i2",
+          "arabic": "مَاذَا يَدْرُسُونَ؟",
+          "prompt": "Apa yang mereka pelajari?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Bahasa Arab",
+              "arabic": "اللُّغَةَ الْعَرَبِيَّةَ"
+            },
+            {
+              "id": "1",
+              "label": "Matematika",
+              "arabic": "الرِّيَاضِيَّاتِ"
+            },
+            {
+              "id": "2",
+              "label": "Sejarah",
+              "arabic": "التَّارِيخَ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut اللُّغَةَ الْعَرَبِيَّةَ.",
+          "skill": "Pemahaman simakan"
+        },
+        {
+          "id": "i3",
+          "arabic": "مَا التَّحِيَّةُ الَّتِي سُمِعَتْ أَوَّلًا؟",
+          "prompt": "Sapaan apa yang terdengar pertama?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Assalamu’alaikum",
+              "arabic": "السَّلَامُ عَلَيْكُمْ"
+            },
+            {
+              "id": "1",
+              "label": "Sampai jumpa",
+              "arabic": "إِلَى اللِّقَاءِ"
+            },
+            {
+              "id": "2",
+              "label": "Terima kasih",
+              "arabic": "شُكْرًا"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Ungkapan pembuka audio adalah السَّلَامُ عَلَيْكُمْ.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i4",
+          "arabic": "مَا مَعْنَى صَبَاحُ الْخَيْرِ؟",
+          "prompt": "Apa arti صَبَاحُ الْخَيْرِ?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Selamat malam",
+              "arabic": "Selamat pagi"
+            },
+            {
+              "id": "1",
+              "arabic": "Selamat tinggal"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "صَبَاحُ الْخَيْرِ merupakan ungkapan selamat pagi.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i5",
+          "arabic": "مَا الْمَوْضُوعُ الرَّئِيسُ؟",
+          "prompt": "Apa topik utama audio?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Belajar di kelas",
+              "arabic": "الدِّرَاسَةُ فِي الْفَصْلِ"
+            },
+            {
+              "id": "1",
+              "label": "Perjalanan",
+              "arabic": "السَّفَرُ"
+            },
+            {
+              "id": "2",
+              "label": "Berbelanja",
+              "arabic": "التَّسَوُّقُ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio membicarakan kegiatan belajar Bahasa Arab di kelas.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i6",
+          "arabic": "مَا الَّذِي يُمْكِنُ اسْتِنْتَاجُهُ؟",
+          "prompt": "Apa yang dapat disimpulkan?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Pembicara menyapa orang yang hadir",
+              "arabic": "الْمُتَحَدِّثُ يُحَيِّي الْحَاضِرِينَ"
+            },
+            {
+              "id": "1",
+              "label": "Pembicara memesan makanan",
+              "arabic": "الْمُتَحَدِّثُ يَطْلُبُ الطَّعَامَ"
+            },
+            {
+              "id": "2",
+              "label": "Pembicara berpamitan",
+              "arabic": "الْمُتَحَدِّثُ يُوَدِّعُ الْأَصْدِقَاءَ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Sapaan di awal dan ungkapan selamat pagi menunjukkan pembicara sedang menyapa.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i7",
+          "arabic": "أَيُّ كَلِمَةٍ تَدُلُّ عَلَى مَكَانِ التَّعَلُّمِ؟",
+          "prompt": "Kata mana menunjukkan tempat belajar?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Kelas",
+              "arabic": "الْفَصْلِ"
+            },
+            {
+              "id": "1",
+              "label": "Pagi",
+              "arabic": "صَبَاحُ"
+            },
+            {
+              "id": "2",
+              "label": "Hari ini",
+              "arabic": "الْيَوْمَ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "الْفَصْلِ berarti kelas.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i8",
+          "arabic": "كَمْ مَعْلُومَةً أَسَاسِيَّةً ذُكِرَتْ؟",
+          "prompt": "Informasi utama apa yang disampaikan?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Harga dan jumlah barang",
+              "arabic": "Sapaan, waktu, dan pelajaran"
+            },
+            {
+              "id": "1",
+              "arabic": "Arah dan transportasi"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio memuat sapaan, waktu pagi, dan pelajaran Bahasa Arab.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i9",
+          "arabic": "مَا الْعِبَارَةُ الَّتِي تَدُلُّ عَلَى الْيَوْمِ؟",
+          "prompt": "Ungkapan mana berarti hari ini?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Hari ini",
+              "arabic": "الْيَوْمَ"
+            },
+            {
+              "id": "1",
+              "label": "Besok",
+              "arabic": "غَدًا"
+            },
+            {
+              "id": "2",
+              "label": "Kemarin",
+              "arabic": "أَمْسِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "الْيَوْمَ berarti hari ini.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i10",
+          "arabic": "مَا الْمَقْصُودُ بِاللُّغَةِ الْعَرَبِيَّةِ؟",
+          "prompt": "Apa yang dimaksud اللُّغَةُ الْعَرَبِيَّةُ?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Bahasa Inggris",
+              "arabic": "Bahasa Arab"
+            },
+            {
+              "id": "1",
+              "arabic": "Bahasa Indonesia"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "اللُّغَةُ الْعَرَبِيَّةُ berarti Bahasa Arab.",
+          "skill": "Kosakata kontekstual"
+        }
+      ]
+    },
+    {
+      "id": "istima-g7-m2",
+      "world": "istima",
+      "grade": 7,
+      "semester": 1,
+      "number": 2,
+      "title": "Membuat Janji",
+      "subtitle": "Dengarkan audio dan temukan informasi penting",
+      "status": "draft_unverified",
+      "duration": 6,
+      "story": {
+        "title": "Membuat Janji",
+        "arabic": "مَوْعِدٌ بَعْدَ الدَّرْسِ",
+        "transcript": "هَلْ تَذْهَبُ إِلَى الْمَكْتَبَةِ بَعْدَ الدَّرْسِ؟ نَعَمْ، أَلْتَقِي بِكَ هُنَاكَ فِي السَّاعَةِ الثَّالِثَةِ.",
+        "translation": "Apakah kamu pergi ke perpustakaan setelah pelajaran? Ya, aku bertemu denganmu di sana pukul tiga.",
+        "questions": [
+          [
+            "أَيْنَ يَلْتَقِي الصَّدِيقَانِ؟",
+            "Di mana kedua teman bertemu?",
+            [
+              "فِي الْمَكْتَبَةِ",
+              "Di perpustakaan",
+              "فِي الْمَطْعَمِ",
+              "Di restoran",
+              "فِي الْبَيْتِ",
+              "Di rumah"
+            ],
+            0,
+            "Percakapan menyebut أَلْتَقِي بِكَ هُنَاكَ setelah pertanyaan tentang perpustakaan."
+          ],
+          [
+            "مَتَى الْمَوْعِدُ؟",
+            "Kapan janji bertemu?",
+            [
+              "فِي السَّاعَةِ الثَّالِثَةِ",
+              "Pukul tiga",
+              "فِي السَّاعَةِ الْخَامِسَةِ",
+              "Pukul lima",
+              "فِي الصَّبَاحِ",
+              "Pagi hari"
+            ],
+            0,
+            "Audio menyebut فِي السَّاعَةِ الثَّالِثَةِ."
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "i1",
+          "arabic": "أَيْنَ يَلْتَقِي الصَّدِيقَانِ؟",
+          "prompt": "Di mana kedua teman bertemu?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Di perpustakaan",
+              "arabic": "فِي الْمَكْتَبَةِ"
+            },
+            {
+              "id": "1",
+              "label": "Di restoran",
+              "arabic": "فِي الْمَطْعَمِ"
+            },
+            {
+              "id": "2",
+              "label": "Di rumah",
+              "arabic": "فِي الْبَيْتِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Percakapan menyebut أَلْتَقِي بِكَ هُنَاكَ setelah pertanyaan tentang perpustakaan.",
+          "skill": "Pemahaman simakan"
+        },
+        {
+          "id": "i2",
+          "arabic": "مَتَى الْمَوْعِدُ؟",
+          "prompt": "Kapan janji bertemu?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Pukul tiga",
+              "arabic": "فِي السَّاعَةِ الثَّالِثَةِ"
+            },
+            {
+              "id": "1",
+              "label": "Pukul lima",
+              "arabic": "فِي السَّاعَةِ الْخَامِسَةِ"
+            },
+            {
+              "id": "2",
+              "label": "Pagi hari",
+              "arabic": "فِي الصَّبَاحِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut فِي السَّاعَةِ الثَّالِثَةِ.",
+          "skill": "Pemahaman simakan"
+        },
+        {
+          "id": "i3",
+          "arabic": "مَا السُّؤَالُ الَّذِي طُرِحَ؟",
+          "prompt": "Apa pertanyaan yang diajukan?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Apakah kamu sudah makan?",
+              "arabic": "Apakah kamu pergi ke perpustakaan setelah pelajaran?"
+            },
+            {
+              "id": "1",
+              "arabic": "Apakah kamu pergi besok?"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio dimulai dengan pertanyaan tentang pergi ke perpustakaan setelah pelajaran.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i4",
+          "arabic": "مَا مَعْنَى أَلْتَقِي بِكَ؟",
+          "prompt": "Apa arti أَلْتَقِي بِكَ?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Aku menulis untukmu",
+              "arabic": "Aku bertemu denganmu"
+            },
+            {
+              "id": "1",
+              "arabic": "Aku menunggu bus"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "أَلْتَقِي بِكَ berarti aku bertemu denganmu.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i5",
+          "arabic": "مَا الْمَوْضُوعُ الرَّئِيسُ؟",
+          "prompt": "Apa topik utama percakapan?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Memesan makanan",
+              "arabic": "Membuat janji bertemu"
+            },
+            {
+              "id": "1",
+              "arabic": "Membeli buku"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Percakapan membahas rencana bertemu di perpustakaan.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i6",
+          "arabic": "مَا الْمَعْلُومَةُ الَّتِي تَحْتَاجُ إِلَى تَذَكُّرِهَا؟",
+          "prompt": "Informasi apa yang perlu diingat?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Warna pakaian",
+              "arabic": "Tempat dan waktu pertemuan"
+            },
+            {
+              "id": "1",
+              "arabic": "Harga buku"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Tempat dan waktu disebutkan secara jelas.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i7",
+          "arabic": "مَاذَا تَدُلُّ كَلِمَةُ هُنَاكَ؟",
+          "prompt": "Apa arti هُنَاكَ?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Di sini",
+              "arabic": "Di sana"
+            },
+            {
+              "id": "1",
+              "arabic": "Sekarang"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "هُنَاكَ berarti di sana.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i8",
+          "arabic": "هَلْ وَافَقَ الشَّخْصُ عَلَى الْمَوْعِدِ؟",
+          "prompt": "Apakah orang tersebut menyetujui janji?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ya",
+              "arabic": "نَعَمْ"
+            },
+            {
+              "id": "1",
+              "label": "Tidak",
+              "arabic": "لَا"
+            },
+            {
+              "id": "2",
+              "label": "Tidak diketahui",
+              "arabic": "لَا نَعْلَمُ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Jawaban نَعَمْ menunjukkan persetujuan.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i9",
+          "arabic": "مَا الَّذِي يُمْكِنُ اسْتِنْتَاجُهُ؟",
+          "prompt": "Apa yang dapat disimpulkan?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Kedua orang merencanakan pertemuan",
+              "arabic": "الشَّخْصَانِ يُخَطِّطَانِ لِلِقَاءِ"
+            },
+            {
+              "id": "1",
+              "label": "Keduanya sedang bepergian",
+              "arabic": "الشَّخْصَانِ فِي رِحْلَةٍ"
+            },
+            {
+              "id": "2",
+              "label": "Keduanya bertengkar",
+              "arabic": "الشَّخْصَانِ يَتَشَاجَرَانِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Pertanyaan dan jawaban menunjukkan kesepakatan untuk bertemu.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i10",
+          "arabic": "مَا مَعْنَى بَعْدَ الدَّرْسِ؟",
+          "prompt": "Apa arti بَعْدَ الدَّرْسِ?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Sebelum pelajaran",
+              "arabic": "Setelah pelajaran"
+            },
+            {
+              "id": "1",
+              "arabic": "Saat malam"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "بَعْدَ الدَّرْسِ berarti setelah pelajaran.",
+          "skill": "Kosakata kontekstual"
+        }
+      ]
+    },
+    {
+      "id": "istima-g7-m3",
+      "world": "istima",
+      "grade": 7,
+      "semester": 1,
+      "number": 3,
+      "title": "Rencana Akhir Pekan",
+      "subtitle": "Dengarkan audio dan temukan informasi penting",
+      "status": "draft_unverified",
+      "duration": 6,
+      "story": {
+        "title": "Rencana Akhir Pekan",
+        "arabic": "خُطَّةُ عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ",
+        "transcript": "فِي يَوْمِ السَّبْتِ أَزُورُ جَدَّتِي. وَفِي يَوْمِ الْأَحَدِ أَقْرَأُ كِتَابًا وَأُسَاعِدُ أُسْرَتِي فِي الْبَيْتِ.",
+        "translation": "Pada hari Sabtu aku mengunjungi nenekku. Pada hari Minggu aku membaca buku dan membantu keluargaku di rumah.",
+        "questions": [
+          [
+            "مَنْ يَزُورُ الْمُتَحَدِّثُ؟",
+            "Siapa yang dikunjungi pembicara?",
+            [
+              "جَدَّتَهُ",
+              "Neneknya",
+              "مُعَلِّمَهُ",
+              "Gurunya",
+              "صَدِيقَهُ",
+              "Temannya"
+            ],
+            0,
+            "Audio menyebut أَزُورُ جَدَّتِي."
+          ],
+          [
+            "مَاذَا يَفْعَلُ يَوْمَ الْأَحَدِ؟",
+            "Apa yang dilakukan hari Minggu?",
+            [
+              "يَقْرَأُ وَيُسَاعِدُ أُسْرَتَهُ",
+              "Membaca dan membantu keluarga",
+              "يَذْهَبُ إِلَى الْمَدْرَسَةِ",
+              "Pergi ke sekolah",
+              "يَلْعَبُ كُرَةَ الْقَدَمِ",
+              "Bermain sepak bola"
+            ],
+            0,
+            "Audio menyebut أَقْرَأُ كِتَابًا وَأُسَاعِدُ أُسْرَتِي."
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "i1",
+          "arabic": "مَنْ يَزُورُ الْمُتَحَدِّثُ؟",
+          "prompt": "Siapa yang dikunjungi pembicara?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Neneknya",
+              "arabic": "جَدَّتَهُ"
+            },
+            {
+              "id": "1",
+              "label": "Gurunya",
+              "arabic": "مُعَلِّمَهُ"
+            },
+            {
+              "id": "2",
+              "label": "Temannya",
+              "arabic": "صَدِيقَهُ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut أَزُورُ جَدَّتِي.",
+          "skill": "Pemahaman simakan"
+        },
+        {
+          "id": "i2",
+          "arabic": "مَاذَا يَفْعَلُ يَوْمَ الْأَحَدِ؟",
+          "prompt": "Apa yang dilakukan hari Minggu?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Membaca dan membantu keluarga",
+              "arabic": "يَقْرَأُ وَيُسَاعِدُ أُسْرَتَهُ"
+            },
+            {
+              "id": "1",
+              "label": "Pergi ke sekolah",
+              "arabic": "يَذْهَبُ إِلَى الْمَدْرَسَةِ"
+            },
+            {
+              "id": "2",
+              "label": "Bermain sepak bola",
+              "arabic": "يَلْعَبُ كُرَةَ الْقَدَمِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut أَقْرَأُ كِتَابًا وَأُسَاعِدُ أُسْرَتِي.",
+          "skill": "Pemahaman simakan"
+        },
+        {
+          "id": "i3",
+          "arabic": "فِي أَيِّ يَوْمٍ يَزُورُ جَدَّتَهُ؟",
+          "prompt": "Pada hari apa ia mengunjungi neneknya?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Hari Sabtu",
+              "arabic": "يَوْمَ السَّبْتِ"
+            },
+            {
+              "id": "1",
+              "label": "Hari Minggu",
+              "arabic": "يَوْمَ الْأَحَدِ"
+            },
+            {
+              "id": "2",
+              "label": "Hari Jumat",
+              "arabic": "يَوْمَ الْجُمُعَةِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut فِي يَوْمِ السَّبْتِ.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i4",
+          "arabic": "مَاذَا يَفْعَلُ يَوْمَ السَّبْتِ؟",
+          "prompt": "Apa yang dilakukan pada hari Sabtu?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Mengunjungi nenek",
+              "arabic": "يَزُورُ جَدَّتَهُ"
+            },
+            {
+              "id": "1",
+              "label": "Membaca buku",
+              "arabic": "يَقْرَأُ كِتَابًا"
+            },
+            {
+              "id": "2",
+              "label": "Pergi ke sekolah",
+              "arabic": "يَذْهَبُ إِلَى الْمَدْرَسَةِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut أَزُورُ جَدَّتِي.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i5",
+          "arabic": "مَا الْمَوْضُوعُ الرَّئِيسُ؟",
+          "prompt": "Apa topik utama audio?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Rencana akhir pekan",
+              "arabic": "خُطَّةُ عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ"
+            },
+            {
+              "id": "1",
+              "label": "Jadwal belajar",
+              "arabic": "جَدْوَلُ الدِّرَاسَةِ"
+            },
+            {
+              "id": "2",
+              "label": "Perjalanan ke laut",
+              "arabic": "رِحْلَةٌ إِلَى الْبَحْرِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyampaikan rencana kegiatan hari Sabtu dan Minggu.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i6",
+          "arabic": "مَا الْعَمَلَانِ فِي يَوْمِ الْأَحَدِ؟",
+          "prompt": "Dua kegiatan apa pada hari Minggu?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Mengunjungi nenek dan berenang",
+              "arabic": "Membaca dan membantu keluarga"
+            },
+            {
+              "id": "1",
+              "arabic": "Belajar dan berbelanja"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut أَقْرَأُ كِتَابًا وَأُسَاعِدُ أُسْرَتِي.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i7",
+          "arabic": "مَا مَعْنَى أُسَاعِدُ؟",
+          "prompt": "Apa arti أُسَاعِدُ?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Aku mengunjungi",
+              "arabic": "Aku membantu"
+            },
+            {
+              "id": "1",
+              "arabic": "Aku bepergian"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "أُسَاعِدُ berarti aku membantu.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i8",
+          "arabic": "أَيْنَ يُسَاعِدُ أُسْرَتَهُ؟",
+          "prompt": "Di mana ia membantu keluarganya?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Di rumah",
+              "arabic": "فِي الْبَيْتِ"
+            },
+            {
+              "id": "1",
+              "label": "Di perpustakaan",
+              "arabic": "فِي الْمَكْتَبَةِ"
+            },
+            {
+              "id": "2",
+              "label": "Di sekolah",
+              "arabic": "فِي الْمَدْرَسَةِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Audio menyebut فِي الْبَيْتِ.",
+          "skill": "Kosakata kontekstual"
+        },
+        {
+          "id": "i9",
+          "arabic": "مَا التَّرْتِيبُ الصَّحِيحُ؟",
+          "prompt": "Urutan yang benar?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Mengunjungi nenek Sabtu, membaca dan membantu Minggu",
+              "arabic": "زيارة الجدة يوم السبت ثم القراءة والمساعدة يوم الأحد"
+            },
+            {
+              "id": "1",
+              "label": "Membaca Minggu lalu sekolah Sabtu",
+              "arabic": "Membantu keluarga Sabtu lalu mengunjungi nenek Minggu"
+            },
+            {
+              "id": "2"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Urutan hari dan aktivitas sesuai audio.",
+          "skill": "Inferensi simakan"
+        },
+        {
+          "id": "i10",
+          "arabic": "مَا الَّذِي يُمْكِنُ اسْتِنْتَاجُهُ؟",
+          "prompt": "Apa yang dapat disimpulkan?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ia merencanakan waktu bersama keluarga",
+              "arabic": "يُخَطِّطُ لِقَضَاءِ وَقْتٍ مَعَ الْأُسْرَةِ"
+            },
+            {
+              "id": "1",
+              "label": "Ia tidak suka membaca",
+              "arabic": "لَا يُحِبُّ الْقِرَاءَةَ"
+            },
+            {
+              "id": "2",
+              "label": "Ia bekerja di perpustakaan",
+              "arabic": "يَعْمَلُ فِي الْمَكْتَبَةِ"
+            }
+          ],
+          "answer": "0",
+          "explanation": "Kunjungan keluarga dan membantu di rumah menunjukkan kegiatan bersama keluarga.",
+          "skill": "Kosakata kontekstual"
+        }
+      ]
+    }
+  ]
+}
